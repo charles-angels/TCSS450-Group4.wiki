@@ -17,5 +17,6 @@ For function names:
 * Ex: onRegisterSuccess()
 
 For component **id** names:
-* fragment_component_nameName
-* Ex: verify_button_cancel
+* fragment_nameName
+NOTE: So if you have a button to cancel in Verify fragment it would be the following:
+* Ex: verify_cancel
