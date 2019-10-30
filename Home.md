@@ -2,15 +2,20 @@ Welcome to the TCSS450-Group4 wiki!
 
 Here are the naming conventions for all variables and more:
 
-For fragment names:
-fragment_nameName
+For fragment/activity **id** names:
+* fragment_nameName
+* activity_nameName
 * Ex: fragment_verify
 
+For fragment **class** names:
+* NameNameFragment
+* NameNameActivity
+* Ex: VerifyFragment
+
 For function names:
-doThisName()
+* doThisStuff()
 * Ex: onRegisterSuccess()
 
-
-For component names:
-fragment_component_nameName
+For component **id** names:
+* fragment_component_nameName
 * Ex: verify_button_cancel
