@@ -7,7 +7,7 @@ For fragment/activity **id** names:
 * activity_nameName
 * Ex: fragment_verify
 
-For fragment **class** names:
+For fragment/activity **class** names:
 * NameNameFragment
 * NameNameActivity
 * Ex: VerifyFragment
