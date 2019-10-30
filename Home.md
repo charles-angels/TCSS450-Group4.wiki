@@ -1,6 +1,7 @@
 Welcome to the TCSS450-Group4 wiki!
 
 Here are the naming conventions for all variables and more:
+camelCase for all of your names.
 
 For fragment/activity **id** names:
 * fragment_nameName
